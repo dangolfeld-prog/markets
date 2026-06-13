@@ -8,7 +8,7 @@ A simple toolkit for tracking and analyzing financial market data.
 - Calculate common technical indicators
 - Export data to CSV or JSON
 
-## Instalation
+## Installation
 
 ```bash
 pip install markets
@@ -27,6 +27,6 @@ print(price)
 
 Pull requests are welcome. Please open an issue first to discuss what you would like to change.
 
-## Lisense
+## License
 
 MIT
